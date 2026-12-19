@@ -4,7 +4,7 @@
 
 package:
   name: r-squash
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: squash_{{ version }}.tar.gz
@@ -16,7 +16,7 @@ source:
 
 build:
   noarch: generic
-  number: 5
+  number: 6
 
   rpaths:
     - lib/R/lib/
